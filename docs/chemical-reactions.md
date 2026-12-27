@@ -47,7 +47,7 @@ ChemDCAT-AP defines six classes for the different roles a substance or device ca
 * **ChemicalProduct** (`NCIT:C48810`): A chemical substance that is produced by a `ChemicalReaction`.
 * **Catalyst** (`SIO:010344`): A substance or material that initiates or accelerates a `ChemicalReaction` without being consumed.
 * **DissolvingSubstance** (`SIO:010417`): A liquid that dissolves other substances.
-* **Reactor** (`AFE:0000153`): The container in which a `ChemicalReaction` takes place. It extends `Device` (from DCAT-AP+) and mixes in the `MaterialisticMixin`.
+* **Reactor** (`allotrope.equipment:0000153`): The container in which a `ChemicalReaction` takes place. It extends `Device` (from DCAT-AP+) and mixes in the `MaterialisticMixin`.
 
 All reaction participants that are chemical substances mix in the `ChemicalSubstanceMixin`, giving them access to `composed_of` (linking to `ChemicalEntity` instances with structure descriptors), `has_concentration`, `has_ph_value`, `has_amount`, and all physical properties from `MaterialisticMixin`.
 
@@ -186,7 +186,7 @@ used_solvent:
 # --- Reaction conditions ---
 has_yield:
   - type:
-      id: VOC4CAT:0005005
+      id: voc4cat:0005005
       title: "yield"
     has_quantity_type: http://qudt.org/vocab/quantitykind/Dimensionless
     unit: http://qudt.org/vocab/unit/PERCENT

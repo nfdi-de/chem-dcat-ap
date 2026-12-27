@@ -20,8 +20,8 @@ ChemDCAT-AP maps every class and slot to established ontology terms via `class_u
 | *MOP*     | [Molecular Process Ontology](https://terminology.nfdi4chem.de/ts/ontologies/mop)                    | Molecular process types (exact mapping)                                                                                                                                                                              |
 | *PROCO*   | [Process Chemistry Ontology](https://terminology.nfdi4chem.de/ts/ontologies/proco)                  | Starting material (`PROCO:0000029`)                                                                                                                                                                                  |
 | *NCIT*    | [NCI Thesaurus OBO Edition](https://terminology.nfdi4chem.de/ts/ontologies/ncit)                    | Product, catalyst, reagent, pH (exact/close mappings)                                                                                                                                                                |
-| *VOC4CAT* | [Voc4Cat - A SKOS vocabulary for Catalysis](https://terminology.nfdi4chem.de/ts/ontologies/voc4cat) | Catalysis-specific terms (exact mappings)                                                                                                                                                                            |
-| *AFE/AFR* | [Allotrope Foundation Ontology](https://terminology.nfdi4chem.de/ts/ontologies/afo)                 | Equipment (`Reactor`), molar mass, concentration (exact mappings)                                                                                                                                                    |
+| *voc4cat* | [Voc4Cat - A SKOS vocabulary for Catalysis](https://terminology.nfdi4chem.de/ts/ontologies/voc4cat) | Catalysis-specific terms (exact mappings)                                                                                                                                                                            |
+| *allotrope.equipment/allotrope.result* | [Allotrope Foundation Ontology](https://terminology.nfdi4chem.de/ts/ontologies/afo)                 | Equipment (`Reactor`), molar mass, concentration (exact mappings)                                                                                                                                                    |
 | *ENVO*    | [The Environment Ontology](https://terminology.nfdi4chem.de/ts/ontologies/envo)                     | `Laboratory` (`ENVO:01001405`)                                                                                                                                                                                       |
 
 ## The `slot_uri` replacement strategy
@@ -146,7 +146,7 @@ Four exceptions exist where a more precise class *is* available:
 - **Density** is mapped to `SIO:001406`, an information content entity about density in SIO.
 - **Yield** is mapped to `CHMO:0002855` (yield percentage), a CHMO class representing the recorded yield value.
 - **Concentration** is mapped to `CHMO:0002820`, a CHMO class for concentration measurements.
-- **Molar mass** is mapped to `AFR:0002409`, an Allotrope Foundation class for molar mass values.
+- **Molar mass** is mapped to `allotrope.result:0002409`, an Allotrope Foundation class for molar mass values.
 
 These four demonstrate that precise mappings are possible when the right class exists in an established ontology. For the remaining quantities, ChemDCAT-AP maps to `qudt:Quantity` and uses `has_quantity_type` (pointing to QUDT QuantityKinds) to differentiate them. The PATO terms appear as `close_mappings` rather than `class_uri` values, because they represent the quality, not the information entity about the quality.
 
@@ -165,7 +165,7 @@ ChemDCAT-AP uses LinkML's `exact_mappings`, `close_mappings`, `broad_mappings`, 
 
 | Annotation        | Meaning                   | Use in ChemDCAT-AP                                                                                                              |
 |-------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| `exact_mappings`  | Equivalent semantics      | `ChemicalReaction` maps exactly to `MOP:0000543`, `REX:0000002`, `AFP:0003711`                                                  |
+| `exact_mappings`  | Equivalent semantics      | `ChemicalReaction` maps exactly to `MOP:0000543`, `REX:0000002`, `allotrope.process:0003711`                                                  |
 | `close_mappings`  | Similar but not identical | `Concentration` close to `PATO:0000033` (PATO captures the quality, not the measurement)                                        |
 | `broad_mappings`  | Target is more general    | `SubstanceSampleCharacterization` broadly maps to `OBI:0000070` (assay), which covers more than just substance characterization |
 | `narrow_mappings` | Target is more specific   | `ChemicalReaction` has narrow mapping to `RXNO:0000329` (a planned synthesis)                                                   |

@@ -296,7 +296,7 @@ This produces the following Turtle (abbreviated for readability):
     # Yield
     SIO:000008 [ a CHMO:0002855 ;
             dcterms:title "Yield [%]" ;
-            dcterms:type VOC4CAT:0005005 ;
+            dcterms:type voc4cat:0005005 ;
             qudt:hasQuantityKind <http://qudt.org/vocab/quantitykind/Dimensionless> ;
             qudt:unit <http://qudt.org/vocab/unit/PERCENT> ;
             prov:value "86.0"^^xsd:float ] ;
@@ -463,7 +463,7 @@ This produces the following Turtle (abbreviated for readability):
 
 ```turtle
 @base <https://search.nfdi4chem.de/dataset/> .
-@prefix AFR: <http://purl.allotrope.org/ontologies/result#AFR_> .
+@prefix allotrope.result: <http://purl.allotrope.org/ontologies/result#AFR_> .
 @prefix BFO: <http://purl.obolibrary.org/obo/BFO_> .
 @prefix SIO: <http://semanticscience.org/resource/SIO_> .
 @prefix CHEBI: <http://purl.obolibrary.org/obo/CHEBI_> .
@@ -503,7 +503,7 @@ This produces the following Turtle (abbreviated for readability):
     SIO:000008 [ a CHEMINF:000059 ; prov:value "KVOIVNBYNQXCNY-BOCHJOTCSA-N" ],
                [ a CHEMINF:000018 ; prov:value "CNCc1csc(n1)c1ccccc1" ],
                [ a CHEMINF:000042 ; prov:value "C11H12N2S" ],
-               [ a AFR:0002409 ;
+               [ a allotrope.result:0002409 ;
                  dcterms:description "Molar mass as specified in PubChem" ;
                  qudt:hasQuantityKind <http://qudt.org/vocab/quantitykind/MolarMass> ;
                  prov:value "204.072119"^^xsd:float ] .
