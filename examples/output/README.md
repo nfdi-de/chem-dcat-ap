@@ -1,215 +1,3 @@
-## AnalysisDataset-001
-### Input
-```yaml
-description:
-- Dataset for 13C nuclear magnetic resonance spectroscopy (13C NMR)
-id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1
-is_about_entity:
-- description: The analysed chemical substance sample CRS-50440.
-  has_part:
-  - description: compound assigned to doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
-    has_qualitative_attribute:
-    - rdf_type:
-        id: CHEMINF:000059
-        title: InChiKey
-      title: assigned InChiKey
-      value: KVOIVNBYNQXCNY-BOCHJOTCSA-N
-    - rdf_type:
-        id: CHEMINF:000113
-        title: InChi
-      title: assigned InChi
-      value: InChI=1S/C11H12N2S/c1-12-7-10-8-14-11(13-10)9-5-3-2-4-6-9/h2-6,8,12H,7H2,1H3
-    - rdf_type:
-        id: CHEMINF:000018
-        title: SMILES descriptor
-      title: assigned SMILES
-      value: CNCc1csc(n1)c1ccccc1
-    - rdf_type:
-        id: CHEMINF:000042
-        title: molecular formula
-      title: assigned molecular formula
-      value: C11H12N2S
-    - description: Chemotion IUPAC name
-      rdf_type:
-        id: CHEMINF:000107
-        title: IUPAC name
-      value: N-methyl-1-(2-phenyl-1,3-thiazol-4-yl)methanamine
-    - description: PubChem IUPAC name
-      rdf_type:
-        id: CHEMINF:000107
-        title: IUPAC name
-      value: Methyl[(2-phenyl-1,3-thiazol-4-yl)methyl]amine
-    has_quantitative_attribute:
-    - description: Molar mass as specified in the Chemotion repository.
-      has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
-      unit: https://qudt.org/vocab/unit/GM-PER-MOL
-      value: 204.072119
-    - description: Molar mass as specified in PubChem
-      has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
-      unit: https://qudt.org/vocab/unit/GM-PER-MOL
-      value: 204.29
-    id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2#EvaluatedCompound
-    other_identifier:
-    - notation: https://pubchem.ncbi.nlm.nih.gov/compound/26248854
-    rdf_type:
-      id: CHEBI:23367
-      title: molecular entity
-  id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
-  rdf_type:
-    id: CHEBI:59999
-    title: chemical substance
-  title: CRS-50440
-other_identifier:
-- notation: https://www.chemotion-repository.net/pid/50434
-theme:
-- preferred_label:
-  - Science and technology
-title:
-- 13C nuclear magnetic resonance spectroscopy (13C NMR)
-was_generated_by:
-- description:
-  - Analysis of NMR spectra.
-  evaluated_entity:
-  - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_Spectrum
-    was_generated_by:
-    - carried_out_by:
-      - description: The NMR spectrometer used.
-        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_Spectrometer
-        rdf_type:
-          id: OBI:0000566
-          title: NMR instrument
-        title: Bruker 400 MHz
-      - description: used solvent
-        has_part:
-        - id: https://pubchem.ncbi.nlm.nih.gov/compound/71583
-          rdf_type:
-            id: CHEBI:85365
-            title: deuterated chloroform
-          title: chloroform-D1 (CDCl3)
-        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_Solvent
-      - id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_AcquisitionNucleus
-        part_of:
-        - description: The atom of the probed nucleus
-          id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_AcquisitionNucleusAtom
-          rdf_type:
-            id: CHEBI:36928
-            title: carbon-13 atom
-          title: 13C
-        title: probed nucleus
-      - description: The used calibration compound
-        has_quantitative_attribute:
-        - description: The chemical shift of the peak used for chemical shift calibration.
-          has_quantity_type: http://qudt.org/vocab/quantitykind/DimensionlessRatio
-          unit: https://qudt.org/vocab/unit/PPM
-          value: 77.16
-        id: https://pubchem.ncbi.nlm.nih.gov/compound/71583
-        rdf_type:
-          id: CHEBI:85365
-          title: deuterated chloroform
-        title: Chloroform-D
-      evaluated_entity:
-      - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
-        title: CRS-50440
-      has_qualitative_attribute:
-      - rdf_type:
-          id: NMR:1400037
-          title: NMR pulse sequence
-        title: Puls programme
-        value: zgpg30
-      has_quantitative_attribute:
-      - has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
-        rdf_type:
-          id: NMR:1400262
-          title: sample temperature information
-        title: sample temperature setting
-        unit: https://qudt.org/vocab/unit/K
-        value: 300.0
-      - has_quantity_type: http://qudt.org/vocab/quantitykind/Count
-        rdf_type:
-          id: NMR:1400087
-          title: number of scans
-        title: Number of scans
-        unit: http://qudt.org/vocab/unit/NUM
-        value: 1024
-      id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR
-      rdf_type:
-        id: CHMO:0000595
-        title: 13C nuclear magnetic resonance spectroscopy
-      title:
-      - CDCl3_13C_NMR
-  - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_Spectrum
-    was_generated_by:
-    - carried_out_by:
-      - description: used spectrometer
-        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_Spectrometer
-        rdf_type:
-          id: OBI:0000566
-          title: NMR instrument
-        title: Bruker 400 MHz
-      - description: used solvent
-        has_part:
-        - id: https://pubchem.ncbi.nlm.nih.gov/compound/679
-          rdf_type:
-            id: CHEBI:28262
-            title: dimethyl sulfoxide
-          title: DMSO
-        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_Solvent
-      - id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_AcquisitionNucleus
-        part_of:
-        - description: The atom of the probed nucleus
-          id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_AcquisitionNucleusAtom
-          rdf_type:
-            id: CHEBI:36928
-            title: carbon-13 atom
-          title: 13C
-        title: probed nucleus
-      - description: The used calibration compound
-        has_quantitative_attribute:
-        - description: The chemical shift of the peak used for chemical shift calibration.
-          has_quantity_type: http://qudt.org/vocab/quantitykind/DimensionlessRatio
-          unit: https://qudt.org/vocab/unit/PPM
-          value: 39.52
-        id: https://pubchem.ncbi.nlm.nih.gov/compound/679
-        rdf_type:
-          id: CHEBI:28262
-          title: dimethyl sulfoxide
-        title: DMSO
-      evaluated_entity:
-      - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
-        title: CRS-50440
-      has_qualitative_attribute:
-      - rdf_type:
-          id: NMR:1400037
-          title: NMR pulse sequence
-        title: Puls programme
-        value: zgpg30
-      has_quantitative_attribute:
-      - has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
-        rdf_type:
-          id: NMR:1400262
-          title: sample temperature information
-        title: sample temperature setting
-        unit: https://qudt.org/vocab/unit/K
-        value: 300.0
-      - has_quantity_type: http://qudt.org/vocab/quantitykind/Count
-        rdf_type:
-          id: NMR:1400087
-          title: number of scans
-        title: Number of scans
-        unit: http://qudt.org/vocab/unit/NUM
-        value: 1024
-      id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR
-      rdf_type:
-        id: CHMO:0000595
-        title: 13C nuclear magnetic resonance spectroscopy
-      title:
-      - DMSO_13C_NMR
-  id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#NMRSpectralAnalysis
-  rdf_type:
-    id: NMR:1400042
-    title: NMR data processing
-
-```
 ## ChemicalReaction-001
 ### Input
 ```yaml
@@ -273,7 +61,7 @@ has_yield:
 - has_quantity_type: http://qudt.org/vocab/quantitykind/Dimensionless
   title: Yield [%]
   type:
-    id: VOC4CAT:0005005
+    id: voc4cat:0005005
     title: yield
   unit: http://qudt.org/vocab/unit/PERCENT
   value: 86
@@ -378,7 +166,7 @@ used_reactant:
     value: 3.355
   has_qualitative_attribute:
   - rdf_type:
-      id: allotrope.result::0002371
+      id: allotrope.result:0002371
       title: purity
     title: Grade/Purity
     value: Glacial
@@ -393,7 +181,7 @@ used_reactor:
 - has_qualitative_attribute:
   - title: Argon atmosphere of the glass ware
     type:
-      id: VOC4CAT:0007809
+      id: voc4cat:0007809
       title: atmosphere
     value: Argon atmosphere
   - title: dryness of the used glass ware
@@ -570,63 +358,6 @@ used_starting_material:
     value: 1.7
   id: https://www.chemotion-repository.net/pid/56408_StartMat-2
   title: 'StartMat-2: chloro(diphenyl)phosphine'
-
-```
-## Dataset-001
-### Input
-```yaml
-description:
-- Dataset for 13C nuclear magnetic resonance spectroscopy (13C NMR)
-id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1
-other_identifier:
-- notation: https://www.chemotion-repository.net/pid/37012
-theme:
-- preferred_label:
-  - Science and technology
-title:
-- 13C nuclear magnetic resonance spectroscopy (13C NMR)
-was_generated_by:
-- description:
-  - The analysis of the spectrum generated by a 13C nuclear magnetic resonance spectroscopy
-  id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DataGeneratingActivity
-
-```
-## MaterialSample-001
-### Input
-```yaml
-derived_from:
-  id: https://www.wikidata.org/wiki/Q4204
-  rdf_type:
-    id: ENVO:01000174
-    title: forest biome
-has_mass:
-- has_quantity_type: http://qudt.org/vocab/quantitykind/Mass
-  title: Mass in mg
-  unit: https://qudt.org/vocab/unit/MilliGM
-  value: 300.0
-has_physical_state: SOLID
-has_pressure:
-- description: This is just a test value for this attribute, well knowing that this
-    value makes no sense for a piece of wood
-  has_quantity_type: http://qudt.org/vocab/quantitykind/Pressure
-  title: Pressure in Bar
-  unit: https://qudt.org/vocab/unit/BAR
-  value: 2.0
-has_temperature:
-- has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
-  title: Temperature
-  unit: https://qudt.org/vocab/unit/DEG_C
-  value: 20.0
-has_volume:
-- has_quantity_type: http://qudt.org/vocab/quantitykind/Volume
-  title: Volume in L
-  unit: https://qudt.org/vocab/unit/L
-  value: 0.03
-id: https://www.example.com/wood3000
-rdf_type:
-  id: ENVO:00002040
-  title: wood
-title: Philip's wood sample
 
 ```
 ## ReactionMonitoringDataset-001
@@ -1603,7 +1334,7 @@ is_about_activity:
   - has_quantity_type: http://qudt.org/vocab/quantitykind/Dimensionless
     title: Yield [%]
     type:
-      id: VOC4CAT:0005005
+      id: voc4cat:0005005
       title: yield
     unit: http://qudt.org/vocab/unit/PERCENT
     value: 86
@@ -1729,7 +1460,7 @@ is_about_activity:
   - has_qualitative_attribute:
     - title: Argon atmosphere of the glass ware
       type:
-        id: VOC4CAT:0007809
+        id: voc4cat:0007809
         title: atmosphere
       value: Argon atmosphere
     - title: dryness of the used glass ware
@@ -1951,6 +1682,275 @@ was_generated_by:
   - Monitoring of the Chemotion Repo synthesis CRR-56408
 
 ```
+## MaterialSample-001
+### Input
+```yaml
+derived_from:
+  id: https://www.wikidata.org/wiki/Q4204
+  rdf_type:
+    id: ENVO:01000174
+    title: forest biome
+has_mass:
+- has_quantity_type: http://qudt.org/vocab/quantitykind/Mass
+  title: Mass in mg
+  unit: https://qudt.org/vocab/unit/MilliGM
+  value: 300.0
+has_physical_state: SOLID
+has_pressure:
+- description: This is just a test value for this attribute, well knowing that this
+    value makes no sense for a piece of wood
+  has_quantity_type: http://qudt.org/vocab/quantitykind/Pressure
+  title: Pressure in Bar
+  unit: https://qudt.org/vocab/unit/BAR
+  value: 2.0
+has_temperature:
+- has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
+  title: Temperature
+  unit: https://qudt.org/vocab/unit/DEG_C
+  value: 20.0
+has_volume:
+- has_quantity_type: http://qudt.org/vocab/quantitykind/Volume
+  title: Volume in L
+  unit: https://qudt.org/vocab/unit/L
+  value: 0.03
+id: https://www.example.com/wood3000
+rdf_type:
+  id: ENVO:00002040
+  title: wood
+title: Philip's wood sample
+
+```
+## AnalysisDataset-001
+### Input
+```yaml
+description:
+- Dataset for 13C nuclear magnetic resonance spectroscopy (13C NMR)
+id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1
+is_about_entity:
+- description: The analysed chemical substance sample CRS-50440.
+  has_part:
+  - description: compound assigned to doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
+    has_qualitative_attribute:
+    - rdf_type:
+        id: CHEMINF:000059
+        title: InChiKey
+      title: assigned InChiKey
+      value: KVOIVNBYNQXCNY-BOCHJOTCSA-N
+    - rdf_type:
+        id: CHEMINF:000113
+        title: InChi
+      title: assigned InChi
+      value: InChI=1S/C11H12N2S/c1-12-7-10-8-14-11(13-10)9-5-3-2-4-6-9/h2-6,8,12H,7H2,1H3
+    - rdf_type:
+        id: CHEMINF:000018
+        title: SMILES descriptor
+      title: assigned SMILES
+      value: CNCc1csc(n1)c1ccccc1
+    - rdf_type:
+        id: CHEMINF:000042
+        title: molecular formula
+      title: assigned molecular formula
+      value: C11H12N2S
+    - description: Chemotion IUPAC name
+      rdf_type:
+        id: CHEMINF:000107
+        title: IUPAC name
+      value: N-methyl-1-(2-phenyl-1,3-thiazol-4-yl)methanamine
+    - description: PubChem IUPAC name
+      rdf_type:
+        id: CHEMINF:000107
+        title: IUPAC name
+      value: Methyl[(2-phenyl-1,3-thiazol-4-yl)methyl]amine
+    has_quantitative_attribute:
+    - description: Molar mass as specified in the Chemotion repository.
+      has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
+      unit: https://qudt.org/vocab/unit/GM-PER-MOL
+      value: 204.072119
+    - description: Molar mass as specified in PubChem
+      has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
+      unit: https://qudt.org/vocab/unit/GM-PER-MOL
+      value: 204.29
+    id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2#EvaluatedCompound
+    other_identifier:
+    - notation: https://pubchem.ncbi.nlm.nih.gov/compound/26248854
+    rdf_type:
+      id: CHEBI:23367
+      title: molecular entity
+  id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
+  rdf_type:
+    id: CHEBI:59999
+    title: chemical substance
+  title: CRS-50440
+other_identifier:
+- notation: https://www.chemotion-repository.net/pid/50434
+theme:
+- preferred_label:
+  - Science and technology
+title:
+- 13C nuclear magnetic resonance spectroscopy (13C NMR)
+was_generated_by:
+- description:
+  - Analysis of NMR spectra.
+  evaluated_entity:
+  - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_Spectrum
+    was_generated_by:
+    - carried_out_by:
+      - description: The NMR spectrometer used.
+        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_Spectrometer
+        rdf_type:
+          id: OBI:0000566
+          title: NMR instrument
+        title: Bruker 400 MHz
+      - description: used solvent
+        has_part:
+        - id: https://pubchem.ncbi.nlm.nih.gov/compound/71583
+          rdf_type:
+            id: CHEBI:85365
+            title: deuterated chloroform
+          title: chloroform-D1 (CDCl3)
+        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_Solvent
+      - id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR_AcquisitionNucleus
+        part_of:
+        - description: The atom of the probed nucleus
+          id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_AcquisitionNucleusAtom
+          rdf_type:
+            id: CHEBI:36928
+            title: carbon-13 atom
+          title: 13C
+        title: probed nucleus
+      - description: The used calibration compound
+        has_quantitative_attribute:
+        - description: The chemical shift of the peak used for chemical shift calibration.
+          has_quantity_type: http://qudt.org/vocab/quantitykind/DimensionlessRatio
+          unit: https://qudt.org/vocab/unit/PPM
+          value: 77.16
+        id: https://pubchem.ncbi.nlm.nih.gov/compound/71583
+        rdf_type:
+          id: CHEBI:85365
+          title: deuterated chloroform
+        title: Chloroform-D
+      evaluated_entity:
+      - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
+        title: CRS-50440
+      has_qualitative_attribute:
+      - rdf_type:
+          id: NMR:1400037
+          title: NMR pulse sequence
+        title: Puls programme
+        value: zgpg30
+      has_quantitative_attribute:
+      - has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
+        rdf_type:
+          id: NMR:1400262
+          title: sample temperature information
+        title: sample temperature setting
+        unit: https://qudt.org/vocab/unit/K
+        value: 300.0
+      - has_quantity_type: http://qudt.org/vocab/quantitykind/Count
+        rdf_type:
+          id: NMR:1400087
+          title: number of scans
+        title: Number of scans
+        unit: http://qudt.org/vocab/unit/NUM
+        value: 1024
+      id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#CDCl3_13C_NMR
+      rdf_type:
+        id: CHMO:0000595
+        title: 13C nuclear magnetic resonance spectroscopy
+      title:
+      - CDCl3_13C_NMR
+  - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_Spectrum
+    was_generated_by:
+    - carried_out_by:
+      - description: used spectrometer
+        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_Spectrometer
+        rdf_type:
+          id: OBI:0000566
+          title: NMR instrument
+        title: Bruker 400 MHz
+      - description: used solvent
+        has_part:
+        - id: https://pubchem.ncbi.nlm.nih.gov/compound/679
+          rdf_type:
+            id: CHEBI:28262
+            title: dimethyl sulfoxide
+          title: DMSO
+        id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_Solvent
+      - id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_AcquisitionNucleus
+        part_of:
+        - description: The atom of the probed nucleus
+          id: https://doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR_AcquisitionNucleusAtom
+          rdf_type:
+            id: CHEBI:36928
+            title: carbon-13 atom
+          title: 13C
+        title: probed nucleus
+      - description: The used calibration compound
+        has_quantitative_attribute:
+        - description: The chemical shift of the peak used for chemical shift calibration.
+          has_quantity_type: http://qudt.org/vocab/quantitykind/DimensionlessRatio
+          unit: https://qudt.org/vocab/unit/PPM
+          value: 39.52
+        id: https://pubchem.ncbi.nlm.nih.gov/compound/679
+        rdf_type:
+          id: CHEBI:28262
+          title: dimethyl sulfoxide
+        title: DMSO
+      evaluated_entity:
+      - id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
+        title: CRS-50440
+      has_qualitative_attribute:
+      - rdf_type:
+          id: NMR:1400037
+          title: NMR pulse sequence
+        title: Puls programme
+        value: zgpg30
+      has_quantitative_attribute:
+      - has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
+        rdf_type:
+          id: NMR:1400262
+          title: sample temperature information
+        title: sample temperature setting
+        unit: https://qudt.org/vocab/unit/K
+        value: 300.0
+      - has_quantity_type: http://qudt.org/vocab/quantitykind/Count
+        rdf_type:
+          id: NMR:1400087
+          title: number of scans
+        title: Number of scans
+        unit: http://qudt.org/vocab/unit/NUM
+        value: 1024
+      id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DMSO_13C_NMR
+      rdf_type:
+        id: CHMO:0000595
+        title: 13C nuclear magnetic resonance spectroscopy
+      title:
+      - DMSO_13C_NMR
+  id: doi:10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#NMRSpectralAnalysis
+  rdf_type:
+    id: NMR:1400042
+    title: NMR data processing
+
+```
+## Dataset-001
+### Input
+```yaml
+description:
+- Dataset for 13C nuclear magnetic resonance spectroscopy (13C NMR)
+id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1
+other_identifier:
+- notation: https://www.chemotion-repository.net/pid/37012
+theme:
+- preferred_label:
+  - Science and technology
+title:
+- 13C nuclear magnetic resonance spectroscopy (13C NMR)
+was_generated_by:
+- description:
+  - The analysis of the spectrum generated by a 13C nuclear magnetic resonance spectroscopy
+  id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N/CHMO0000595.1#DataGeneratingActivity
+
+```
 ## SubstanceSample-001
 ### Input
 ```yaml
@@ -2009,57 +2009,6 @@ other_identifier:
 rdf_type:
   id: CHEBI:59999
   title: Chemical Substance
-title: CRS-50440
-
-```
-## SubstanceSample-002
-### Input
-```yaml
-composed_of:
-- description: compound assigned to https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
-  has_molar_mass:
-  - description: Molar mass as specified in the Chemotion repository.
-    has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
-    unit: https://qudt.org/vocab/unit/GM-PER-MOL
-    value: 204.072119
-  - description: Molar mass as specified in PubChem.
-    has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
-    unit: https://qudt.org/vocab/unit/GM-PER-MOL
-    value: 204.29
-  id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2#EvaluatedCompound
-  inchi:
-  - title: assigned InChi
-    value: InChI=1S/C11H12N2S/c1-12-7-10-8-14-11(13-10)9-5-3-2-4-6-9/h2-6,8,12H,7H2,1H3
-  inchikey:
-  - title: assigned InChiKey
-    value: UGRXAOUDHZOHPF-UHFFFAOYSA-N
-  iupac_name:
-  - description: Chemotion IUPAC name
-    value: N-methyl-1-(2-phenyl-1,3-thiazol-4-yl)methanamine
-  - description: PubChem IUPAC name
-    value: Methyl[(2-phenyl-1,3-thiazol-4-yl)methyl]amine
-  molecular_formula:
-  - title: assigned molecular formula
-    value: C11H12N2S
-  other_identifier:
-  - notation: https://pubchem.ncbi.nlm.nih.gov/compound/26248854
-  smiles:
-  - title: assigned SMILES
-    value: ' CNCc1csc(n1)c1ccccc1'
-has_quantitative_attribute:
-- has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
-  rdf_type:
-    id: NMR:1400025
-    title: sample temperature in magnet
-  title: sample temperature in magnet
-  unit: https://qudt.org/vocab/unit/K
-  value: 300.0
-id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
-other_identifier:
-- notation: https://www.chemotion-repository.net/pid/50440
-rdf_type:
-  id: CHEBI:59999
-  title: chemical substance
 title: CRS-50440
 
 ```
@@ -2166,5 +2115,56 @@ was_generated_by:
     title: heteronuclear single quantum coherence
   title:
   - X27932
+
+```
+## SubstanceSample-002
+### Input
+```yaml
+composed_of:
+- description: compound assigned to https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
+  has_molar_mass:
+  - description: Molar mass as specified in the Chemotion repository.
+    has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
+    unit: https://qudt.org/vocab/unit/GM-PER-MOL
+    value: 204.072119
+  - description: Molar mass as specified in PubChem.
+    has_quantity_type: http://qudt.org/vocab/quantitykind/MolarMass
+    unit: https://qudt.org/vocab/unit/GM-PER-MOL
+    value: 204.29
+  id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2#EvaluatedCompound
+  inchi:
+  - title: assigned InChi
+    value: InChI=1S/C11H12N2S/c1-12-7-10-8-14-11(13-10)9-5-3-2-4-6-9/h2-6,8,12H,7H2,1H3
+  inchikey:
+  - title: assigned InChiKey
+    value: UGRXAOUDHZOHPF-UHFFFAOYSA-N
+  iupac_name:
+  - description: Chemotion IUPAC name
+    value: N-methyl-1-(2-phenyl-1,3-thiazol-4-yl)methanamine
+  - description: PubChem IUPAC name
+    value: Methyl[(2-phenyl-1,3-thiazol-4-yl)methyl]amine
+  molecular_formula:
+  - title: assigned molecular formula
+    value: C11H12N2S
+  other_identifier:
+  - notation: https://pubchem.ncbi.nlm.nih.gov/compound/26248854
+  smiles:
+  - title: assigned SMILES
+    value: ' CNCc1csc(n1)c1ccccc1'
+has_quantitative_attribute:
+- has_quantity_type: http://qudt.org/vocab/quantitykind/Temperature
+  rdf_type:
+    id: NMR:1400025
+    title: sample temperature in magnet
+  title: sample temperature in magnet
+  unit: https://qudt.org/vocab/unit/K
+  value: 300.0
+id: https://dx.doi.org/10.14272/UGRXAOUDHZOHPF-UHFFFAOYSA-N.2
+other_identifier:
+- notation: https://www.chemotion-repository.net/pid/50440
+rdf_type:
+  id: CHEBI:59999
+  title: chemical substance
+title: CRS-50440
 
 ```

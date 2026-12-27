@@ -30,7 +30,7 @@ from pydantic import (
 
 
 metamodel_version = "1.12.0"
-version = "0.1.0rc4.post1.dev0+4d5c71ce"
+version = "0.1.0rc4.post10.dev0+9d0cb280"
 
 
 class ConfiguredBaseModel(BaseModel):
@@ -66,7 +66,7 @@ class LinkMLMeta(RootModel):
         return key in self.root
 
 
-linkml_meta = LinkMLMeta({'default_prefix': 'chemdcatap',
+linkml_meta = LinkMLMeta({'default_prefix': 'dp-chem',
      'default_range': 'string',
      'description': 'This is an extension of the DCAT Application Profile PLUS '
                     'LinkML schema. It is intended to be used by NFDI4Chem & '
@@ -75,7 +75,7 @@ linkml_meta = LinkMLMeta({'default_prefix': 'chemdcatap',
                     'metadata for a dataset.',
      'id': 'https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/',
      'imports': ['linkml:types',
-                 'dcatap_plus:latest/schema/dcat_ap_plus',
+                 'dp:latest/schema/dcat_ap_plus',
                  'chemical_entities_ap',
                  'chemical_reaction_ap'],
      'license': 'CC-BY 4.0',
@@ -128,8 +128,6 @@ linkml_meta = LinkMLMeta({'default_prefix': 'chemdcatap',
                                      'prefix_reference': 'http://purl.allotrope.org/ontologies/role#AFRL_'},
                   'biolink': {'prefix_prefix': 'biolink',
                               'prefix_reference': 'https://w3id.org/biolink/vocab/'},
-                  'chemdcatap': {'prefix_prefix': 'chemdcatap',
-                                 'prefix_reference': 'https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/'},
                   'dcat': {'prefix_prefix': 'dcat',
                            'prefix_reference': 'http://www.w3.org/ns/dcat#'},
                   'dcatap_plus': {'prefix_prefix': 'dcatap_plus',
@@ -138,6 +136,10 @@ linkml_meta = LinkMLMeta({'default_prefix': 'chemdcatap',
                               'prefix_reference': 'http://purl.org/dc/terms/'},
                   'doi': {'prefix_prefix': 'doi',
                           'prefix_reference': 'https://doi.org/'},
+                  'dp': {'prefix_prefix': 'dp',
+                         'prefix_reference': 'https://w3id.org/nfdi-de/dcat-ap-plus/'},
+                  'dp-chem': {'prefix_prefix': 'dp-chem',
+                              'prefix_reference': 'https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/'},
                   'foaf': {'prefix_prefix': 'foaf',
                            'prefix_reference': 'http://xmlns.com/foaf/0.1/'},
                   'linkml': {'prefix_prefix': 'linkml',
@@ -6603,7 +6605,7 @@ class Concentration(QuantitativeAttribute):
     """
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'class_uri': 'CHMO:0002820',
          'close_mappings': ['PATO:0000033'],
-         'exact_mappings': ['edam:2140',
+         'exact_mappings': ['edam.data:2140',
                             'NCIT:C41185',
                             'voc4cat:0007244',
                             'allotrope.result:0002036'],

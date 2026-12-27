@@ -24,20 +24,21 @@
    "allotrope.result": "http://purl.allotrope.org/ontologies/result#AFR_",
    "allotrope.role": "http://purl.allotrope.org/ontologies/role#AFRL_",
    "biolink": "https://w3id.org/biolink/vocab/",
-   "chemdcatap": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/",
-   "chemical_entities_ap": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/",
    "dcat": "http://www.w3.org/ns/dcat#",
    "dcatap": "http://data.europa.eu/r5r/",
    "dcatap_plus": "https://w3id.org/nfdi-de/dcat-ap-plus/",
    "dcterms": "http://purl.org/dc/terms/",
    "doi": "https://doi.org/",
-   "edam": "http://edamontology.org/data_",
+   "dp": "https://w3id.org/nfdi-de/dcat-ap-plus/",
+   "dp-chem": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/",
+   "dp-chem-entity": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/",
+   "dp-mat": "https://w3id.org/nfdi-de/dcat-ap-plus/materials/",
+   "edam.data": "http://edamontology.org/data_",
    "eli": "http://data.europa.eu/eli/ontology#",
    "epos": "https://www.epos-eu.org/epos-dcat-ap#",
    "foaf": "http://xmlns.com/foaf/0.1/",
    "linkml": "https://w3id.org/linkml/",
    "locn": "http://www.w3.org/ns/locn#",
-   "material_entities_ap": "https://w3id.org/nfdi-de/dcat-ap-plus/materials/",
    "odrl": "http://www.w3.org/ns/odrl/2/",
    "owl": "http://www.w3.org/2002/07/owl#",
    "prov": "http://www.w3.org/ns/prov#",
@@ -103,7 +104,7 @@
       "@id": "SIO:010345"
    },
    "ChemicalSubstanceMixin": {
-      "@id": "chemical_entities_ap:ChemicalSubstanceMixin"
+      "@id": "dp-chem-entity:ChemicalSubstanceMixin"
    },
    "ClassifierMixin": {
       "@id": "dcatap_plus:ClassifierMixin"
@@ -202,7 +203,7 @@
       "@id": "BFO:0000040"
    },
    "MaterialisticMixin": {
-      "@id": "material_entities_ap:MaterialisticMixin"
+      "@id": "dp-mat:MaterialisticMixin"
    },
    "MaterialSample": {
       "@id": "OBI:0000747"
@@ -238,7 +239,7 @@
       "@id": "odrl:Policy"
    },
    "PolymerMixin": {
-      "@id": "chemical_entities_ap:PolymerMixin"
+      "@id": "dp-chem-entity:PolymerMixin"
    },
    "PolymerSample": {
       "@id": "SIO:001378"

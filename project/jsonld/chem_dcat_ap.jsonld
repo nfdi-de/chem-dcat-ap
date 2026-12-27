@@ -8,10 +8,10 @@
     "https://gitlab.com/opensourcelab/scientificdata/scidats/-/blob/feature/linkml-schemata/schemata/metadata_model_scidats_dcat_ap.yaml?ref_type=heads"
   ],
   "id": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/",
-  "version": "0.1.0rc4.post1.dev0+4d5c71ce",
+  "version": "0.1.0rc4.post10.dev0+9d0cb280",
   "imports": [
     "linkml:types",
-    "dcatap_plus:latest/schema/dcat_ap_plus",
+    "dp:latest/schema/dcat_ap_plus",
     "chemical_entities_ap",
     "chemical_reaction_ap",
     "material_entities_ap"
@@ -19,11 +19,15 @@
   "license": "CC-BY 4.0",
   "prefixes": [
     {
-      "prefix_prefix": "chemdcatap",
+      "prefix_prefix": "dp-chem",
       "prefix_reference": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/"
     },
     {
       "prefix_prefix": "dcatap_plus",
+      "prefix_reference": "https://w3id.org/nfdi-de/dcat-ap-plus/"
+    },
+    {
+      "prefix_prefix": "dp",
       "prefix_reference": "https://w3id.org/nfdi-de/dcat-ap-plus/"
     },
     {
@@ -187,7 +191,7 @@
       "prefix_reference": "http://purl.obolibrary.org/obo/ENVO_"
     }
   ],
-  "default_prefix": "chemdcatap",
+  "default_prefix": "dp-chem",
   "default_range": "string",
   "subsets": [
     {
@@ -9171,7 +9175,7 @@
       "from_schema": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/",
       "exact_mappings": [
         "CHMO:0002820",
-        "edam:2140",
+        "edam.data:2140",
         "NCIT:C41185",
         "voc4cat:0007244",
         "allotrope.result:0002036"
@@ -9989,8 +9993,8 @@
   ],
   "metamodel_version": "1.12.0",
   "source_file": "chem_dcat_ap.yaml",
-  "source_file_date": "2026-10-20T08:46:30",
-  "source_file_size": 7618,
+  "source_file_date": "2026-12-27T15:22:08",
+  "source_file_size": 7881,
   "@type": "SchemaDefinition",
   "@context": [
     "project/jsonld/chem_dcat_ap.context.jsonld",
