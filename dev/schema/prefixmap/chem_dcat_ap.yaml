@@ -1,14 +1,8 @@
 {
-   "AFE": "http://purl.allotrope.org/ontologies/equipment#AFE_",
-   "AFP": "http://purl.allotrope.org/ontologies/process#AFP_",
-   "AFR": "http://purl.allotrope.org/ontologies/result#AFR_",
-   "AFRL": "http://purl.allotrope.org/ontologies/role#AFRL_",
-   "AFX": "http://purl.allotrope.org/ontologies/property#AFX_",
    "BFO": "http://purl.obolibrary.org/obo/BFO_",
    "CHEBI": "http://purl.obolibrary.org/obo/CHEBI_",
    "CHEMINF": "http://semanticscience.org/resource/CHEMINF_",
    "CHMO": "http://purl.obolibrary.org/obo/CHMO_",
-   "EDAM": "http://edamontology.org/data_",
    "ENVO": "http://purl.obolibrary.org/obo/ENVO_",
    "FOODON": "http://purl.obolibrary.org/obo/FOODON_",
    "IAO": "http://purl.obolibrary.org/obo/IAO_",
@@ -23,23 +17,28 @@
    "RXNO": "http://purl.obolibrary.org/obo/RXNO_",
    "SIO": "http://semanticscience.org/resource/SIO_",
    "T4FS": "http://purl.obolibrary.org/obo/T4FS_",
-   "VOC4CAT": "https://w3id.org/nfdi4cat/voc4cat_",
    "adms": "http://www.w3.org/ns/adms#",
+   "allotrope.equipment": "http://purl.allotrope.org/ontologies/equipment#AFE_",
+   "allotrope.process": "http://purl.allotrope.org/ontologies/process#AFP_",
+   "allotrope.property": "http://purl.allotrope.org/ontologies/property#AFX_",
+   "allotrope.result": "http://purl.allotrope.org/ontologies/result#AFR_",
+   "allotrope.role": "http://purl.allotrope.org/ontologies/role#AFRL_",
    "biolink": "https://w3id.org/biolink/vocab/",
-   "chemdcatap": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/",
-   "chemical_entities_ap": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/",
    "dcat": "http://www.w3.org/ns/dcat#",
    "dcatap": "http://data.europa.eu/r5r/",
    "dcatap_plus": "https://w3id.org/nfdi-de/dcat-ap-plus/",
    "dcterms": "http://purl.org/dc/terms/",
    "doi": "https://doi.org/",
+   "dp": "https://w3id.org/nfdi-de/dcat-ap-plus/",
+   "dp-chem": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/",
+   "dp-chem-entity": "https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/",
+   "dp-mat": "https://w3id.org/nfdi-de/dcat-ap-plus/materials/",
+   "edam.data": "http://edamontology.org/data_",
    "eli": "http://data.europa.eu/eli/ontology#",
    "epos": "https://www.epos-eu.org/epos-dcat-ap#",
-   "ex": "http://example.org/",
    "foaf": "http://xmlns.com/foaf/0.1/",
    "linkml": "https://w3id.org/linkml/",
    "locn": "http://www.w3.org/ns/locn#",
-   "material_entities_ap": "https://w3id.org/nfdi-de/dcat-ap-plus/materials/",
    "odrl": "http://www.w3.org/ns/odrl/2/",
    "owl": "http://www.w3.org/2002/07/owl#",
    "prov": "http://www.w3.org/ns/prov#",
@@ -52,6 +51,7 @@
    "spdx": "http://spdx.org/rdf/terms#",
    "time": "http://www.w3.org/2006/time#",
    "vcard": "http://www.w3.org/2006/vcard/ns#",
+   "voc4cat": "https://w3id.org/nfdi4cat/voc4cat_",
    "Activity": {
       "@id": "prov:Activity"
    },
@@ -104,7 +104,7 @@
       "@id": "SIO:010345"
    },
    "ChemicalSubstanceMixin": {
-      "@id": "chemical_entities_ap:ChemicalSubstanceMixin"
+      "@id": "dp-chem-entity:ChemicalSubstanceMixin"
    },
    "ClassifierMixin": {
       "@id": "dcatap_plus:ClassifierMixin"
@@ -203,7 +203,7 @@
       "@id": "BFO:0000040"
    },
    "MaterialisticMixin": {
-      "@id": "material_entities_ap:MaterialisticMixin"
+      "@id": "dp-mat:MaterialisticMixin"
    },
    "MaterialSample": {
       "@id": "OBI:0000747"
@@ -218,7 +218,7 @@
       "@id": "qudt:Quantity"
    },
    "MolarMass": {
-      "@id": "AFR:0002409"
+      "@id": "allotrope.result:0002409"
    },
    "MolecularFormula": {
       "@id": "CHEMINF:000042"
@@ -239,7 +239,7 @@
       "@id": "odrl:Policy"
    },
    "PolymerMixin": {
-      "@id": "chemical_entities_ap:PolymerMixin"
+      "@id": "dp-chem-entity:PolymerMixin"
    },
    "PolymerSample": {
       "@id": "SIO:001378"
@@ -263,7 +263,7 @@
       "@id": "dcat:Dataset"
    },
    "Reactor": {
-      "@id": "AFE:0000153"
+      "@id": "allotrope.equipment:0000153"
    },
    "Reagent": {
       "@id": "SIO:010411"

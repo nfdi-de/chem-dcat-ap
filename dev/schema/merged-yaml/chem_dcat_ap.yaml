@@ -9,20 +9,23 @@ see_also:
 - https://github.com/HendrikBorgelt/DCAT-ap_as_LinkML_template/blob/main/src/dcatlinkml/schema/dcatlinkml.yaml
 - https://gitlab.com/opensourcelab/scientificdata/scidats/-/blob/feature/linkml-schemata/schemata/metadata_model_scidats_dcat_ap.yaml?ref_type=heads
 id: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
-version: 0.1.0rc4.post4.dev0+45f38bbb
+version: 0.1.0rc4.post5.dev0+19968c07
 imports:
 - linkml:types
-- dcatap_plus:latest/schema/dcat_ap_plus
+- dp:latest/schema/dcat_ap_plus
 - chemical_entities_ap
 - chemical_reaction_ap
 - material_entities_ap
 license: CC-BY 4.0
 prefixes:
-  chemdcatap:
-    prefix_prefix: chemdcatap
+  dp-chem:
+    prefix_prefix: dp-chem
     prefix_reference: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
   dcatap_plus:
     prefix_prefix: dcatap_plus
+    prefix_reference: https://w3id.org/nfdi-de/dcat-ap-plus/
+  dp:
+    prefix_prefix: dp
     prefix_reference: https://w3id.org/nfdi-de/dcat-ap-plus/
   linkml:
     prefix_prefix: linkml
@@ -105,9 +108,6 @@ prefixes:
   MOP:
     prefix_prefix: MOP
     prefix_reference: http://purl.obolibrary.org/obo/MOP_
-  ex:
-    prefix_prefix: ex
-    prefix_reference: http://example.org/
   NCIT:
     prefix_prefix: NCIT
     prefix_reference: http://purl.obolibrary.org/obo/NCIT_
@@ -120,20 +120,20 @@ prefixes:
   NMR:
     prefix_prefix: NMR
     prefix_reference: 'http://nmrML.org/nmrCV#NMR:'
-  AFE:
-    prefix_prefix: AFE
+  allotrope.equipment:
+    prefix_prefix: allotrope.equipment
     prefix_reference: http://purl.allotrope.org/ontologies/equipment#AFE_
-  AFRL:
-    prefix_prefix: AFRL
+  allotrope.role:
+    prefix_prefix: allotrope.role
     prefix_reference: http://purl.allotrope.org/ontologies/role#AFRL_
-  AFP:
-    prefix_prefix: AFP
+  allotrope.process:
+    prefix_prefix: allotrope.process
     prefix_reference: http://purl.allotrope.org/ontologies/process#AFP_
-  AFR:
-    prefix_prefix: AFR
+  allotrope.result:
+    prefix_prefix: allotrope.result
     prefix_reference: http://purl.allotrope.org/ontologies/result#AFR_
-  VOC4CAT:
-    prefix_prefix: VOC4CAT
+  voc4cat:
+    prefix_prefix: voc4cat
     prefix_reference: https://w3id.org/nfdi4cat/voc4cat_
   PROCO:
     prefix_prefix: PROCO
@@ -147,7 +147,7 @@ prefixes:
   ENVO:
     prefix_prefix: ENVO
     prefix_reference: http://purl.obolibrary.org/obo/ENVO_
-default_prefix: chemdcatap
+default_prefix: dp-chem
 default_range: string
 subsets:
   domain_agnostic_core:
@@ -2094,7 +2094,7 @@ slots:
     mappings:
     - BFO:0000051
     close_mappings:
-    - AFX:0000940
+    - allotrope.property:0000940
     is_a: has_part
     slot_uri: BFO:0000051
     owner: ChemicalSubstanceMixin
@@ -9187,7 +9187,7 @@ classes:
       ChemicalSubstance containing 6.02 x 10^23 atoms or molecules.
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/
     exact_mappings:
-    - AFR:0002409
+    - allotrope.result:0002409
     close_mappings:
     - PATO:0001681
     is_a: Mass
@@ -9199,7 +9199,7 @@ classes:
     - quantitativeAttribute__unit
     - ClassifierMixin_type
     - rdf_type
-    class_uri: AFR:0002409
+    class_uri: allotrope.result:0002409
   Concentration:
     name: Concentration
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/Concentration
@@ -9208,10 +9208,10 @@ classes:
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/
     exact_mappings:
     - CHMO:0002820
-    - EDAM:2140
+    - edam.data:2140
     - NCIT:C41185
-    - VOC4CAT:0007244
-    - AFR:0002036
+    - voc4cat:0007244
+    - allotrope.result:0002036
     close_mappings:
     - PATO:0000033
     narrow_mappings:
@@ -9254,7 +9254,7 @@ classes:
     exact_mappings:
     - SIO:001089
     - NCIT:C45997
-    - AFR:0001142
+    - allotrope.result:0001142
     close_mappings:
     - PATO:0001842
     is_a: QuantitativeAttribute
@@ -9369,7 +9369,7 @@ classes:
     - has_ph_value
     - composed_of
     - has_amount
-    class_uri: chemical_entities_ap:ChemicalSubstanceMixin
+    class_uri: dp-chem-entity:ChemicalSubstanceMixin
   PolymerMixin:
     name: PolymerMixin
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/PolymerMixin
@@ -9392,7 +9392,7 @@ classes:
     - has_ph_value
     - composed_of
     - has_amount
-    class_uri: chemical_entities_ap:PolymerMixin
+    class_uri: dp-chem-entity:PolymerMixin
   ChemicalReaction:
     name: ChemicalReaction
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/ChemicalReaction
@@ -9403,7 +9403,7 @@ classes:
     - SIO:010345
     - MOP:0000543
     - REX:0000002
-    - AFP:0003711
+    - allotrope.process:0003711
     narrow_mappings:
     - RXNO:0000329
     is_a: EvaluatedActivity
@@ -9496,7 +9496,7 @@ classes:
     - solvent
     exact_mappings:
     - SIO:010417
-    - VOC4CAT:0007246
+    - voc4cat:0007246
     - NCIT:C45790
     is_a: AgenticEntity
     mixins:
@@ -9533,7 +9533,7 @@ classes:
     exact_mappings:
     - SIO:010411
     - NCIT:C802
-    - VOC4CAT:0000101
+    - voc4cat:0000101
     close_mappings:
     - OBI:0001879
     - PROCO:0000029
@@ -9571,7 +9571,7 @@ classes:
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/
     exact_mappings:
     - NCIT:C48810
-    - VOC4CAT:0000194
+    - voc4cat:0000194
     close_mappings:
     - ENVO:2000000
     is_a: MaterialEntity
@@ -9608,7 +9608,7 @@ classes:
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/
     exact_mappings:
     - SIO:010344
-    - VOC4CAT:0000194
+    - voc4cat:0000194
     - NCIT:C48810
     close_mappings:
     - CHEBI:35223
@@ -9646,8 +9646,8 @@ classes:
       reaction or process.
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/
     exact_mappings:
-    - AFE:0000153
-    - VOC4CAT:0007017
+    - allotrope.equipment:0000153
+    - voc4cat:0007017
     is_a: Device
     mixins:
     - MaterialisticMixin
@@ -9669,7 +9669,7 @@ classes:
     - has_volume
     - has_density
     - has_pressure
-    class_uri: AFE:0000153
+    class_uri: allotrope.equipment:0000153
   Yield:
     name: Yield
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/Yield
@@ -9680,7 +9680,7 @@ classes:
     from_schema: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/
     exact_mappings:
     - CHMO:0002855
-    - VOC4CAT:0005005
+    - voc4cat:0005005
     is_a: QuantitativeAttribute
     slots:
     - title
@@ -9744,7 +9744,7 @@ classes:
     - has_volume
     - has_density
     - has_pressure
-    class_uri: material_entities_ap:MaterialisticMixin
+    class_uri: dp-mat:MaterialisticMixin
   MaterialEntity:
     name: MaterialEntity
     definition_uri: https://w3id.org/nfdi-de/dcat-ap-plus/materials/MaterialEntity
@@ -9793,7 +9793,7 @@ classes:
     exact_mappings:
     - OBI:0000747
     - SIO:001050
-    - VOC4CAT:0005056
+    - voc4cat:0005056
     is_a: EvaluatedEntity
     mixins:
     - MaterialisticMixin
@@ -9920,6 +9920,6 @@ classes:
     class_uri: qudt:Quantity
 metamodel_version: 1.12.0
 source_file: chem_dcat_ap.yaml
-source_file_date: '2026-12-01T08:09:56'
-source_file_size: 7591
+source_file_date: '2026-12-27T17:07:27'
+source_file_size: 7880
 

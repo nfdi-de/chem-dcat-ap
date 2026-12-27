@@ -1339,7 +1339,7 @@
     <span class="c"># Yield</span>
     <span class="nn">SIO</span><span class="p">:</span><span class="nt">000008</span> <span class="p">[</span> <span class="kt">a</span> <span class="nn">CHMO</span><span class="p">:</span><span class="nt">0002855</span> <span class="p">;</span>
             <span class="nn">dcterms</span><span class="p">:</span><span class="nt">title</span> <span class="s">"Yield [%]"</span> <span class="p">;</span>
-            <span class="nn">dcterms</span><span class="p">:</span><span class="nt">type</span> <span class="nn">VOC4CAT</span><span class="p">:</span><span class="nt">0005005</span> <span class="p">;</span>
+            <span class="nn">dcterms</span><span class="p">:</span><span class="nt">type</span> <span class="nn">voc4cat</span><span class="p">:</span><span class="nt">0005005</span> <span class="p">;</span>
             <span class="nn">qudt</span><span class="p">:</span><span class="nt">hasQuantityKind</span> <span class="nv">&lt;http://qudt.org/vocab/quantitykind/Dimensionless&gt;</span> <span class="p">;</span>
             <span class="nn">qudt</span><span class="p">:</span><span class="nt">unit</span> <span class="nv">&lt;http://qudt.org/vocab/unit/PERCENT&gt;</span> <span class="p">;</span>
             <span class="nn">prov</span><span class="p">:</span><span class="nt">value</span> <span class="s">"86.0"</span><span class="p">^^</span><span class="nn">xsd</span><span class="p">:</span><span class="nt">float</span> <span class="p">]</span> <span class="p">;</span>
@@ -1493,7 +1493,7 @@
 </ul>
 <p>This produces the following Turtle (abbreviated for readability):</p>
 <div class="highlight"><pre><span></span><code><span class="k">@base</span><span class="w"> </span><span class="nv">&lt;https://search.nfdi4chem.de/dataset/&gt;</span><span class="w"> </span><span class="p">.</span>
-<span class="k">@prefix</span><span class="w"> </span><span class="nn">AFR:</span><span class="w"> </span><span class="nv">&lt;http://purl.allotrope.org/ontologies/result#AFR_&gt;</span><span class="w"> </span><span class="p">.</span>
+<span class="err">@prefix</span> <span class="nn">allotrope.result</span><span class="p">:</span> <span class="nv">&lt;http://purl.allotrope.org/ontologies/result#AFR_&gt;</span> <span class="p">.</span>
 <span class="k">@prefix</span><span class="w"> </span><span class="nn">BFO:</span><span class="w"> </span><span class="nv">&lt;http://purl.obolibrary.org/obo/BFO_&gt;</span><span class="w"> </span><span class="p">.</span>
 <span class="k">@prefix</span><span class="w"> </span><span class="nn">SIO:</span><span class="w"> </span><span class="nv">&lt;http://semanticscience.org/resource/SIO_&gt;</span><span class="w"> </span><span class="p">.</span>
 <span class="k">@prefix</span><span class="w"> </span><span class="nn">CHEBI:</span><span class="w"> </span><span class="nv">&lt;http://purl.obolibrary.org/obo/CHEBI_&gt;</span><span class="w"> </span><span class="p">.</span>
@@ -1533,7 +1533,7 @@
     <span class="nn">SIO</span><span class="p">:</span><span class="nt">000008</span> <span class="p">[</span> <span class="kt">a</span> <span class="nn">CHEMINF</span><span class="p">:</span><span class="nt">000059</span> <span class="p">;</span> <span class="nn">prov</span><span class="p">:</span><span class="nt">value</span> <span class="s">"KVOIVNBYNQXCNY-BOCHJOTCSA-N"</span> <span class="p">],</span>
                <span class="p">[</span> <span class="kt">a</span> <span class="nn">CHEMINF</span><span class="p">:</span><span class="nt">000018</span> <span class="p">;</span> <span class="nn">prov</span><span class="p">:</span><span class="nt">value</span> <span class="s">"CNCc1csc(n1)c1ccccc1"</span> <span class="p">],</span>
                <span class="p">[</span> <span class="kt">a</span> <span class="nn">CHEMINF</span><span class="p">:</span><span class="nt">000042</span> <span class="p">;</span> <span class="nn">prov</span><span class="p">:</span><span class="nt">value</span> <span class="s">"C11H12N2S"</span> <span class="p">],</span>
-               <span class="p">[</span> <span class="kt">a</span> <span class="nn">AFR</span><span class="p">:</span><span class="nt">0002409</span> <span class="p">;</span>
+               <span class="p">[</span> <span class="kt">a</span> <span class="nn">allotrope.result</span><span class="p">:</span><span class="nt">0002409</span> <span class="p">;</span>
                  <span class="nn">dcterms</span><span class="p">:</span><span class="nt">description</span> <span class="s">"Molar mass as specified in PubChem"</span> <span class="p">;</span>
                  <span class="nn">qudt</span><span class="p">:</span><span class="nt">hasQuantityKind</span> <span class="nv">&lt;http://qudt.org/vocab/quantitykind/MolarMass&gt;</span> <span class="p">;</span>
                  <span class="nn">prov</span><span class="p">:</span><span class="nt">value</span> <span class="s">"204.072119"</span><span class="p">^^</span><span class="nn">xsd</span><span class="p">:</span><span class="nt">float</span> <span class="p">]</span> <span class="p">.</span>

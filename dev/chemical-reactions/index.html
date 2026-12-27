@@ -975,7 +975,7 @@
 <li><strong>ChemicalProduct</strong> (<code>NCIT:C48810</code>): A chemical substance that is produced by a <code>ChemicalReaction</code>.</li>
 <li><strong>Catalyst</strong> (<code>SIO:010344</code>): A substance or material that initiates or accelerates a <code>ChemicalReaction</code> without being consumed.</li>
 <li><strong>DissolvingSubstance</strong> (<code>SIO:010417</code>): A liquid that dissolves other substances.</li>
-<li><strong>Reactor</strong> (<code>AFE:0000153</code>): The container in which a <code>ChemicalReaction</code> takes place. It extends <code>Device</code> (from DCAT-AP+) and mixes in the <code>MaterialisticMixin</code>.</li>
+<li><strong>Reactor</strong> (<code>allotrope.equipment:0000153</code>): The container in which a <code>ChemicalReaction</code> takes place. It extends <code>Device</code> (from DCAT-AP+) and mixes in the <code>MaterialisticMixin</code>.</li>
 </ul>
 <p>All reaction participants that are chemical substances mix in the <code>ChemicalSubstanceMixin</code>, giving them access to <code>composed_of</code> (linking to <code>ChemicalEntity</code> instances with structure descriptors), <code>has_concentration</code>, <code>has_ph_value</code>, <code>has_amount</code>, and all physical properties from <code>MaterialisticMixin</code>.</p>
 <p><code>StartingMaterial</code>, <code>Reagent</code>, and <code>Catalyst</code> carry a <code>has_molar_equivalent</code> slot for expressing stoichiometric ratios relative to a reference substance. <code>DissolvingSubstance</code> carries a <code>has_percentage_of_total</code> slot for tracking how solvent volume is distributed across steps in a multi-step reaction. These slots are specific to the reaction context and are not inherited from the mixins.</p>
@@ -1126,7 +1126,7 @@
 <span class="c1"># --- Reaction conditions ---</span>
 <span class="nt">has_yield</span><span class="p">:</span>
 <span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">type</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">id</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">VOC4CAT:0005005</span>
+<span class="w">      </span><span class="nt">id</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">voc4cat:0005005</span>
 <span class="w">      </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="s">"yield"</span>
 <span class="w">    </span><span class="nt">has_quantity_type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http://qudt.org/vocab/quantitykind/Dimensionless</span>
 <span class="w">    </span><span class="nt">unit</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">http://qudt.org/vocab/unit/PERCENT</span>

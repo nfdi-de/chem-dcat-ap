@@ -1157,12 +1157,12 @@
 <td>Product, catalyst, reagent, pH (exact/close mappings)</td>
 </tr>
 <tr>
-<td><em>VOC4CAT</em></td>
+<td><em>voc4cat</em></td>
 <td><a href="https://terminology.nfdi4chem.de/ts/ontologies/voc4cat">Voc4Cat - A SKOS vocabulary for Catalysis</a></td>
 <td>Catalysis-specific terms (exact mappings)</td>
 </tr>
 <tr>
-<td><em>AFE/AFR</em></td>
+<td><em>allotrope.equipment/allotrope.result</em></td>
 <td><a href="https://terminology.nfdi4chem.de/ts/ontologies/afo">Allotrope Foundation Ontology</a></td>
 <td>Equipment (<code>Reactor</code>), molar mass, concentration (exact mappings)</td>
 </tr>
@@ -1356,7 +1356,7 @@
 <li><strong>Density</strong> is mapped to <code>SIO:001406</code>, an information content entity about density in SIO.</li>
 <li><strong>Yield</strong> is mapped to <code>CHMO:0002855</code> (yield percentage), a CHMO class representing the recorded yield value.</li>
 <li><strong>Concentration</strong> is mapped to <code>CHMO:0002820</code>, a CHMO class for concentration measurements.</li>
-<li><strong>Molar mass</strong> is mapped to <code>AFR:0002409</code>, an Allotrope Foundation class for molar mass values.</li>
+<li><strong>Molar mass</strong> is mapped to <code>allotrope.result:0002409</code>, an Allotrope Foundation class for molar mass values.</li>
 </ul>
 <p>These four demonstrate that precise mappings are possible when the right class exists in an established ontology. For the remaining quantities, ChemDCAT-AP maps to <code>qudt:Quantity</code> and uses <code>has_quantity_type</code> (pointing to QUDT QuantityKinds) to differentiate them. The PATO terms appear as <code>close_mappings</code> rather than <code>class_uri</code> values, because they represent the quality, not the information entity about the quality.</p>
 <div class="admonition tip">
@@ -1380,7 +1380,7 @@
 <tr>
 <td><code>exact_mappings</code></td>
 <td>Equivalent semantics</td>
-<td><code>ChemicalReaction</code> maps exactly to <code>MOP:0000543</code>, <code>REX:0000002</code>, <code>AFP:0003711</code></td>
+<td><code>ChemicalReaction</code> maps exactly to <code>MOP:0000543</code>, <code>REX:0000002</code>, <code>allotrope.process:0003711</code></td>
 </tr>
 <tr>
 <td><code>close_mappings</code></td>
