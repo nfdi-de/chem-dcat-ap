@@ -6,8 +6,8 @@ description: |-
   This is an application profile for chemical entities to be used for extending the DCAT-AP-PLUS.
 license: CC-BY 4.0
 prefixes:
-  chemical_entities_ap: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/
-  chemdcatap: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
+  dp-chem-entity: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/entity/
+  dp-chem: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
   linkml: https://w3id.org/linkml/
   biolink: https://w3id.org/biolink/vocab/
   schema: http://schema.org/
@@ -31,8 +31,8 @@ prefixes:
   allotrope.result: http://purl.allotrope.org/ontologies/result#AFR_
   CHEBI: http://purl.obolibrary.org/obo/CHEBI_
   voc4cat: https://w3id.org/nfdi4cat/voc4cat_
-  edam: http://edamontology.org/data_
-default_prefix: chemical_entities_ap
+  edam.data: http://edamontology.org/data_
+default_prefix: dp-chem-entity
 default_range: string
 imports:
   - linkml:types
@@ -107,7 +107,7 @@ classes:
     class_uri: CHMO:0002820
     description: A QuantitativeAttribute of a ChemicalSubstance that represents the amount of a constituent divided by the volume of the mixture.
     exact_mappings:
-      - edam:2140
+      - edam.data:2140
       - NCIT:C41185
       - voc4cat:0007244
       - allotrope.result:0002036

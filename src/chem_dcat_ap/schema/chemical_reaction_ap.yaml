@@ -6,9 +6,9 @@ description: |-
   This is an application profile for chemical reactions that is intended to be used as an extension of DCAT-AP-PLUS.
 license: CC-BY 4.0
 prefixes:
-  chemical_reaction_ap: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/
-  chemdcatap: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
-  dcatap_plus: https://w3id.org/nfdi-de/dcat-ap-plus/
+  dp-chem-react: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/reaction/
+  dp-chem: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
+  dp: https://w3id.org/nfdi-de/dcat-ap-plus/
   linkml: https://w3id.org/linkml/
   biolink: https://w3id.org/biolink/vocab/
   schema: http://schema.org/
@@ -47,11 +47,11 @@ prefixes:
   time: http://www.w3.org/2006/time#
   REX: http://purl.obolibrary.org/obo/REX_
   ENVO: http://purl.obolibrary.org/obo/ENVO_
-default_prefix: chemical_reaction_ap
+default_prefix: dp-chem-react
 default_range: string
 imports:
   - linkml:types
-  - dcatap_plus:latest/schema/dcat_ap_plus
+  - dp:latest/schema/dcat_ap_plus
   - chemical_entities_ap
 
 classes:

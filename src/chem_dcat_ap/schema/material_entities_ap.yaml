@@ -6,8 +6,8 @@ description: |-
   This is an application profile for material entities to be used for extending the DCAT-AP-PLUS.
 license: CC-BY 4.0
 prefixes:
-  material_entities_ap: https://w3id.org/nfdi-de/dcat-ap-plus/materials/
-  dcatap_plus: https://w3id.org/nfdi-de/dcat-ap-plus/
+  dp-mat: https://w3id.org/nfdi-de/dcat-ap-plus/materials/
+  dp: https://w3id.org/nfdi-de/dcat-ap-plus/
   linkml: https://w3id.org/linkml/
   biolink: https://w3id.org/biolink/vocab/
   schema: http://schema.org/
@@ -28,11 +28,11 @@ prefixes:
   allotrope.role: http://purl.allotrope.org/ontologies/role#AFRL_
   allotrope.process: http://purl.allotrope.org/ontologies/process#AFP_
   voc4cat: https://w3id.org/nfdi4cat/voc4cat_
-default_prefix: material_entities_ap
+default_prefix: dp-mat
 default_range: string
 imports:
   - linkml:types
-  - dcatap_plus:latest/schema/dcat_ap_plus
+  - dp:latest/schema/dcat_ap_plus
 
 classes:
   MaterialisticMixin:

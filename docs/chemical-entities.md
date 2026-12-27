@@ -25,7 +25,7 @@ The `ChemicalEntity` shape is mapped to `CHEBI:23367` (labeled _molecular entity
 | `smiles`            | `SMILES`           | `CHEMINF:000018` | SMILES line notation       |
 | `molecular_formula` | `MolecularFormula` | `CHEMINF:000042` | Hill system formula        |
 | `iupac_name`        | `IUPACName`        | `CHEMINF:000107` | Systematic IUPAC name      |
-| `has_molar_mass`    | `MolarMass`        | `AFR:0002409`    | Molar mass quantity        |
+| `has_molar_mass`    | `MolarMass`        | `allotrope.result:0002409`    | Molar mass quantity        |
 
 The first five are `QualitativeAttribute` subclasses (string-valued descriptors); `MolarMass` is a `QuantitativeAttribute` subclass (numeric-valued with unit). All use `slot_uri: SIO:000008` (has attribute). All descriptor slots are `recommended: true`, meaning they should be provided when available but are not required for validation.
 
@@ -60,9 +60,9 @@ The `composed_of` slot (a sub-slot of `has_part`, mapped to `BFO:0000051`) links
 
 | Class | class_uri | Parent | Mappings |
 |---|---|---|---|
-| `Concentration` | `CHMO:0002820` | `QuantitativeAttribute` | exact: `EDAM:2140`, `NCIT:C41185`, `VOC4CAT:0007244`, `AFR:0002036` |
+| `Concentration` | `CHMO:0002820` | `QuantitativeAttribute` | exact: `edam.data:2140`, `NCIT:C41185`, `voc4cat:0007244`, `allotrope.result:0002036` |
 | `AmountOfSubstance` | `qudt:Quantity` | `QuantitativeAttribute` | close: `PATO:0000070` |
-| `PHValue` | `SIO:001089` | `QuantitativeAttribute` | exact: `NCIT:C45997`, `AFR:0001142` |
+| `PHValue` | `SIO:001089` | `QuantitativeAttribute` | exact: `NCIT:C45997`, `allotrope.result:0001142` |
 
 These follow the DCAT-AP+ [QuantitativeAttribute pattern](https://nfdi-de.github.io/dcat-ap-plus/latest/design-patterns/#quantitativeattribute). Each narrows the semantic intent while preserving the structural `value` + `has_quantity_type` + `unit` shape.
 
